@@ -16,7 +16,7 @@ permissions:
 
 jobs:
   foundation:
-    uses: baobab-platform/shared/.github/workflows/foundation-repository-gates.yml@2229fee5c2f12a93935c88877aee21e0a5d73e51 # BXS-05 verified private-registry Foundation increment
+    uses: baobab-platform/shared/.github/workflows/foundation-repository-gates.yml@21bb6787b4f01e2553cda7d0c2ec49a7848dff15 # BXS-05 verified private-registry Foundation increment
     with:
       foundation_ref: "2229fee5c2f12a93935c88877aee21e0a5d73e51"
       dependency_review_enabled: true
